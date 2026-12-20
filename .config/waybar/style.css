@@ -1,0 +1,145 @@
+* {
+    border: none;
+    font-family: "JetBrains Mono Nerd Font";
+    font-size: 13px;
+    min-height: 0;
+}
+window#waybar {
+    background-color: rgba(0, 0, 0, 0.0);
+    color: #ffffff;
+}
+
+#waybar > box {
+  background-color: rgba(42, 50, 57, 0.75);
+  border-radius: 0px;
+  margin: 0px 0px 0px 0px;
+  border-bottom: 3px solid rgba(87, 111, 131, 1);
+}
+
+#custom-window-title {
+    margin: 100px 0;
+    border-radius: 5px;
+    margin-top: 2px;
+    margin-left: 2px;
+    padding: 0 4px;    
+}
+#custom-bluetooth {
+	margin-top: 2px;
+	font-size: 15px;
+	border-radius: 5px;
+}
+#language {
+        font-size: 17px;
+	margin-top: 2px;
+}
+#custom-active_wifi {
+	margin-right: 7px;
+	margin-left: 7px;
+	border-radius: 5px;
+	font-size: 14px;
+	margin-top: 2px;
+}
+
+
+#custom-firefox, #custom-steam, #custom-discord, #custom-telegram-desktop, #custom-alacritty, #custom-youtube-music, #custom-keyboard {
+	margin-right: 4px;
+	margin-left: 4px;
+	border-radius: 5px;
+	font-size: 17px;
+	margin-top: 2px;
+}
+
+#custom-launcher {
+    background-color: transparent;
+    color: #89b4fa;
+    font-size: 20px;
+    padding: 0 10px;
+    margin: 2px 0;
+}
+
+
+#workspaces {
+background-color: rgba (0, 0, 0, 0);
+color: #FFFFFF;
+border: 0px solid black;
+margin-top: 0px;
+border: #2A3239;;
+border-radius: 0px; 
+}
+
+#workspaces button {
+    background-color: rgba (0, 0, 0, 0);
+    color: #FFFFFF;
+    margin: 2px;
+    padding: 0px;
+    border: none; /* убираем стандартную рамку */
+}
+
+#workspaces button.active {
+    color: #FFFFFF;
+	border-bottom: 3px solid rgba(87, 111, 131, 1);
+	border-radius: 0px;
+}
+#workspaces button:hover {
+  color: #2A3239;;
+  border: none;
+  box-shadow: none;
+  transition: none;
+}
+#temperature {
+    padding: 0px 0px 0px 16px;
+    margin: 0px 0;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    margin-top: 2px;
+}
+
+#clock{
+	padding: 0px 0px 0px 2px;  /* 2 - сверху снизу, 6 - српава, слева*/
+	padding-right: 10px;
+	margin: 0px 0;
+	border-radius: 0px;
+	margin-top: 2px;
+}
+#disk{ 
+    margin: 0px 0;
+    border-bottom-right-radius: 5px;
+    border-top-right-radius: 5px;
+    margin-top: 2px;
+
+}
+#battery{
+    padding: 4px 12px; /* 10px сверху, 20px справа, 30px снизу, 40px слева */
+    margin: 0px 0;
+    margin-top: 2px;
+}
+#network{
+    border-radius: 0px;
+    border-bottom-left-radius: 5px;
+    border-top-left-radius: 5px;
+}
+#pulseaudio {
+        padding: 0px 4px;
+	border-bottom-right-radius: 5px;
+	border-top-right-radius: 5px;
+	margin-top: 2px;
+}
+#memory {
+        padding: 0px 4px 0px 0px;
+        border-radius: 0px;
+	margin-top: 2px;
+}
+#cpu{
+        padding: 0px 4px 0px 12px;
+        border-radius: 0px;
+	margin-top: 2px;
+}
+#custom-power {
+    background-color: transparent;
+    color: #f38ba8;
+    font-size: 20px;
+    padding: 0 12px;
+    margin: 4px 0;
+    margin-top: 2px;
+}
+
