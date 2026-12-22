@@ -174,7 +174,7 @@
 
     "custom/power": {
         "format": " ",
-        "on-click": "hyprlock",
+        "on-click": "systemctl hibernate",
         "tooltip": false
     },
 }
